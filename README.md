@@ -1,42 +1,4 @@
-<!-- ═══════════════════════════════════════════════════════════════════════════
-  GITHUB PROFILE README — Abdul Kabir  ·  theme "Sage Studio" (from portfolio-v2)
-  sage #edefe9 · surface #f4f6f1 · ink #141513 · muted #4a4d47
-  outline #c8ccc2 · charcoal plane #161616 · accent chartreuse #cbe23b
 
-  ── DEPLOY ────────────────────────────────────────────────────────────────────
-  1. Create a PUBLIC repo named EXACTLY your username:  abdul-kabir-jawed
-  2. Put this README.md AND the whole  assets/  folder in it. The nameplate,
-     footer and reel are relative-path images — they only render if the
-     assets/ folder is committed alongside this file.
-  3. Commit. It appears on your profile at github.com/abdul-kabir-jawed
-
-  ── THE VIDEO (no upload needed) ──────────────────────────────────────────────
-  The hero uses  assets/reel.webp  (3.3 MB, animated, loops forever). It renders
-  inline the moment the repo is pushed — no drag-and-drop, no upload dialog.
-  OPTIONAL upgrade to a real video player WITH SOUND: open any repo → Issues →
-  New issue → drag  assets/reel-small.mp4  in → copy the github.com/user-attachments
-  URL → replace the <img ...reel.webp...> line with:
-      https://user-attachments-url-here      (bare URL on its own blank line)
-
-  ── BANNERS ───────────────────────────────────────────────────────────────────
-  The header (assets/nameplate.png), the About spec sheet (assets/specsheet.png)
-  and the footer (assets/footer.png) are custom images rendered in the Sage
-  palette — committed files, so they ALWAYS show and never rate-limit. To edit
-  the text/rows and re-render all three, edit + run  assets/make-banners.py.
-
-  ── STATS CARD (fix the blank card) ───────────────────────────────────────────
-  The stats + top-langs cards use github-readme-stats. The official public server
-  (github-readme-stats.vercel.app) is frequently rate-limited → blank / 503, which
-  is why yours was empty. Below they point at a community MIRROR that's currently
-  live. For a card that NEVER goes blank, self-host in ~5 min (free):
-    1. Fork  github.com/anuraghazra/github-readme-stats
-    2. Create a GitHub token (classic, no scopes) at github.com/settings/tokens
-    3. Import the fork at vercel.com → add env var  PAT_1 = <your token> → Deploy
-    4. Replace the stats host below with your  <your-app>.vercel.app  domain.
-  Streak + activity-graph use different services and already work.
-═══════════════════════════════════════════════════════════════════════════════ -->
-
-<!-- ░░ HERO ░░ · nameplate is a COMMITTED image (assets/nameplate.png) — always renders -->
 <div align="center">
 
 <img src="assets/nameplate.png" width="100%" alt="Abdul Kabir — Full-Stack Developer & AI Agent Engineer" />
@@ -48,7 +10,6 @@
 
 <br/>
 
-<!-- ▶ zero-upload inline reel · to swap for a video-with-sound see the comment at top -->
 <img src="assets/reel.webp" width="260" alt="Showreel" />
 
 <br/><br/>
@@ -227,11 +188,6 @@ React Native / Expo mobile apps — cross-platform builds from a shared codebase
 <br/><br/>
 
 <img height="170" alt="Abdul Kabir's GitHub stats" src="https://github-readme-stats-git-master-rickstaa.vercel.app/api?username=abdul-kabir-jawed&show_icons=true&hide_border=false&border_color=c8ccc2&bg_color=edefe9&title_color=141513&text_color=4a4d47&icon_color=141513&rank_icon=percentile&include_all_commits=true&count_private=true" />
-
-
-<br/><br/>
-
-<img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=abdul-kabir-jawed&hide_border=false&border=c8ccc2&background=edefe9&stroke=c8ccc2&ring=141513&fire=cbe23b&currStreakNum=141513&currStreakLabel=4a4d47&sideNums=141513&sideLabels=4a4d47&dates=787c74" />
 
 
 </div>
