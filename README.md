@@ -3,7 +3,8 @@
 
 <img src="assets/nameplate.png" width="100%" alt="Abdul Kabir — Full-Stack Developer & AI Agent Engineer" />
 
-<br/>
+
+<br/><br/>
 
 [![Typing headline](https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=900&color=141513&background=EDEFE9&center=true&vCenter=true&width=700&height=54&lines=AI+Agents+%C2%B7+MCP+%C2%B7+RAG;AI+Agents+%C2%B7+MCP+Servers+%C2%B7+RAG+Systems;Full-Stack+Development+%C2%B7+Modern+Web+Apps)](https://github.com/abdul-kabir-jawed)
 
