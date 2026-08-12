@@ -221,7 +221,6 @@ React Native / Expo mobile apps — cross-platform builds from a shared codebase
 
 <div align="center">
 
-<!-- ▼ if these two cards are blank, the mirror is rate-limited — self-host per the comment at top -->
 
 <img height="170" alt="Abdul Kabir's most used languages" src="https://github-readme-stats-git-master-rickstaa.vercel.app/api/top-langs/?username=abdul-kabir-jawed&layout=compact&hide_border=false&border_color=c8ccc2&bg_color=edefe9&title_color=141513&text_color=4a4d47&langs_count=8" />
 
