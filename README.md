@@ -1,13 +1,18 @@
 
 <div align="center">
 
-<img src="assets/nameplate.png" width="100%" alt="Abdul Kabir — Full-Stack Developer & AI Agent Engineer" />
+<img src="assets/nameplate.png" width="100%" alt="Abdul Kabir Jawed — Full-Stack &amp; Agentic AI Engineer" />
+
+# Abdul Kabir Jawed
+
+**Full-Stack &amp; Agentic AI Engineer — Karachi, Pakistan**
 
 
 <br/><br/>
 
 [![Typing headline](https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=900&color=141513&background=EDEFE9&center=true&vCenter=true&width=700&height=54&lines=AI+Agents+%C2%B7+MCP+%C2%B7+RAG;AI+Agents+%C2%B7+MCP+Servers+%C2%B7+RAG+Systems;Full-Stack+Development+%C2%B7+Modern+Web+Apps)](https://github.com/abdul-kabir-jawed)
 
+**AI agents · MCP servers · RAG systems · Full-stack web applications**
 
 <br/>
 
@@ -27,9 +32,11 @@
 
 I'm a **Full-Stack Developer & Agentic AI Engineer** focused on building modern web applications and AI systems end to end.
 
-My work spans **AI agents, MCP servers, tool orchestration, RAG systems, vectorless RAG, context engineering, and retrieval pipelines**, alongside the full-stack infrastructure required to ship them in production. I build with **OpenAI Agents SDK, LangChain, Python, FastAPI, Node.js, Express, Next.js, and React**, connecting intelligent systems to real products.
+My work spans **AI agents, MCP servers, tool orchestration, RAG systems, vectorless RAG, context engineering, and retrieval pipelines**, alongside the full-stack infrastructure those systems need to actually run. I build with **OpenAI Agents SDK, LangChain, Python, FastAPI, Node.js, Express, Next.js, and React**, connecting intelligent systems to real products.
 
 On the frontend, I create responsive and interactive experiences using **Next.js, React, React Native, GSAP, and Three.js**. On the backend, I work with **PostgreSQL, MongoDB, Redis, REST APIs, WebSockets, and scalable service architectures**.
+
+**Work you can read the code of:** a [Physical AI &amp; Humanoid Robotics textbook](https://github.com/abdul-kabir-jawed/agent-mcp-rag-projects/tree/main/physical-ai-humanoid-textbook) (8 chapters, Docusaurus, RAG chatbot on Qdrant + Gemini, Urdu localisation) · a [multi-agent todo application](https://github.com/abdul-kabir-jawed/agent-mcp-rag-projects/tree/main/evolution-of-todo) built in phases from a console app to OpenAI Agents SDK + a 6-tool MCP server + FastAPI + Next.js + Postgres · an [AI job scraper](https://github.com/abdul-kabir-jawed/python-projects/tree/main/scraping-projects/ai-job-scraper) using Patchright and AgentQL against CDP bot detection · [two merged pull requests](https://github.com/abdul-kabir-jawed/contributions) into openai/openai-agents-python.
 
 I'm particularly interested in the intersection of **AI agents, developer tooling, automation, and full-stack product engineering**—turning complex workflows into reliable systems that users can actually use.
 
@@ -58,10 +65,30 @@ React Native · GSAP · Three.js · Modern UI Engineering · Interactive Experie
 </td>
 
 </tr>
+<tr>
+
+<td valign="top" colspan="3">
+
+**◆ Automation & Data**
+Patchright · AgentQL · Playwright · browser automation against bot detection · structured LLM extraction · pandas · SQLAlchemy · SQLite · Docker · GitHub Actions.
+
+</td>
+
+</tr>
 </table>
 
 
 <img src="assets/specsheet.png" width="100%" alt="At a glance — focus, stack, data, motion, availability" />
+
+| | |
+|---|---|
+| **Focus** | AI agents · MCP servers · RAG systems · full-stack web applications |
+| **Agents** | OpenAI Agents SDK · Model Context Protocol · handoffs · guardrails · tool orchestration |
+| **Retrieval** | Qdrant · Gemini embeddings · chunking · vectorless RAG · context engineering |
+| **Stack** | Python · FastAPI · Next.js · React · TypeScript · Node.js · Express · PostgreSQL |
+| **Automation** | Patchright · AgentQL · Playwright · structured LLM extraction · pandas · SQLite |
+| **Infra** | Docker · GitHub Actions · Kubernetes manifests · Docusaurus |
+| **Based in** | Karachi, Pakistan — open to remote |
 
 ---
 
@@ -72,17 +99,17 @@ React Native · GSAP · Three.js · Modern UI Engineering · Interactive Experie
 <td width="50%" valign="top">
 
 #### 🤖 &nbsp;[agent-mcp-rag-projects](https://github.com/abdul-kabir-jawed/agent-mcp-rag-projects)
-Agentic AI in practice — MCP servers, tool orchestration and RAG pipelines, one experiment per folder.
+Two systems: a Docusaurus textbook with a RAG chatbot, and a multi-agent todo app built up over five phases.
 <br/><br/>
-`PYTHON` &nbsp;·&nbsp; `MCP` &nbsp;·&nbsp; `RAG`
+`OpenAI Agents SDK` &nbsp;·&nbsp; `MCP` &nbsp;·&nbsp; `Qdrant`
 
 </td>
 <td width="50%" valign="top">
 
-#### 🧰 &nbsp;[claude-code-toolkit](https://github.com/abdul-kabir-jawed/claude-code-toolkit)
-Personal Claude Code tooling — custom skills, subagents and MCP server configs I actually ship with.
+#### 📚 &nbsp;[physical-ai-humanoid-textbook](https://github.com/abdul-kabir-jawed/agent-mcp-rag-projects/tree/main/physical-ai-humanoid-textbook)
+8-chapter textbook on physical AI and humanoid robotics, with a retrieval chatbot over its own content and an Urdu locale.
 <br/><br/>
-`Claude Code` &nbsp;·&nbsp; `Agents` &nbsp;·&nbsp; `MCP`
+`Docusaurus` &nbsp;·&nbsp; `RAG` &nbsp;·&nbsp; `Qdrant + Gemini`
 
 </td>
 </tr>
@@ -90,17 +117,17 @@ Personal Claude Code tooling — custom skills, subagents and MCP server configs
 <td width="50%" valign="top">
 
 #### 🧱 &nbsp;[fullstack-projects](https://github.com/abdul-kabir-jawed/fullstack-projects)
-Full-stack builds — backend + frontend, one self-contained app per folder.
+Front-end builds in vanilla HTML, CSS and JavaScript — including a hackathon social site built without a framework.
 <br/><br/>
-`Next.js` &nbsp;·&nbsp; `Node` &nbsp;·&nbsp; `CSS`
+`HTML` &nbsp;·&nbsp; `CSS` &nbsp;·&nbsp; `JavaScript`
 
 </td>
 <td width="50%" valign="top">
 
-#### ☁️ &nbsp;[cloud-native-cicd](https://github.com/abdul-kabir-jawed/cloud-native-cicd)
-Cloud-native & CI/CD — Kubernetes, Docker, GitHub Actions and infrastructure-as-code.
+#### 🤖 &nbsp;[evolution-of-todo](https://github.com/abdul-kabir-jawed/agent-mcp-rag-projects/tree/main/evolution-of-todo)
+One app rebuilt five times: console → FastAPI → OpenAI Agents SDK → 6-tool MCP server → Next.js + Postgres, with k8s manifests and Compose.
 <br/><br/>
-`Docker` &nbsp;·&nbsp; `K8s` &nbsp;·&nbsp; `Actions`
+`Agents SDK` &nbsp;·&nbsp; `FastAPI` &nbsp;·&nbsp; `Next.js`
 
 </td>
 </tr>
@@ -108,23 +135,23 @@ Cloud-native & CI/CD — Kubernetes, Docker, GitHub Actions and infrastructure-a
 <td width="50%" valign="top">
 
 #### 🐍 &nbsp;[python-projects](https://github.com/abdul-kabir-jawed/python-projects)
-Python by domain — currently an AI job scraper under `scraping-projects/`.
+AI job scraper: Patchright to defeat CDP-based bot detection, AgentQL for resilient selectors, typed records to SQLite/CSV.
 <br/><br/>
-`Python` &nbsp;·&nbsp; `Scraping` &nbsp;·&nbsp; `AI`
+`Patchright` &nbsp;·&nbsp; `AgentQL` &nbsp;·&nbsp; `Tool use`
 
 </td>
 <td width="50%" valign="top">
 
-#### 📱 &nbsp;[react-native-projects](https://github.com/abdul-kabir-jawed/react-native-projects)
-React Native / Expo mobile apps — cross-platform builds from a shared codebase.
+#### 🤝 &nbsp;[contributions](https://github.com/abdul-kabir-jawed/contributions)
+Two merged PRs into `openai/openai-agents-python` — a `NoneType` crash in `Agent.clone()` I found, reproduced and fixed, plus a tracing fix.
 <br/><br/>
-`React Native` &nbsp;·&nbsp; `Expo`
+`Open source` &nbsp;·&nbsp; `Agents SDK`
 
 </td>
 </tr>
 </table>
 
-<sub>More → 🔗 [automation-workflow](https://github.com/abdul-kabir-jawed/automation-workflow) (n8n, pipelines) &nbsp;·&nbsp; 🎨 [portfolio](https://github.com/abdul-kabir-jawed/portfolio) (React · GSAP) &nbsp;·&nbsp; 🤝 [contributions](https://github.com/abdul-kabir-jawed/contributions) (merged PRs)</sub>
+<sub>Also in this account, still being filled in: 🧰 [claude-code-toolkit](https://github.com/abdul-kabir-jawed/claude-code-toolkit) &nbsp;·&nbsp; ☁️ [cloud-native-cicd](https://github.com/abdul-kabir-jawed/cloud-native-cicd) &nbsp;·&nbsp; 📱 [react-native-projects](https://github.com/abdul-kabir-jawed/react-native-projects) &nbsp;·&nbsp; 🔗 [automation-workflow](https://github.com/abdul-kabir-jawed/automation-workflow) &nbsp;·&nbsp; 🎨 [portfolio](https://github.com/abdul-kabir-jawed/portfolio). Everything in the cards above is live code.</sub>
 
 ---
 
@@ -175,6 +202,10 @@ React Native / Expo mobile apps — cross-platform builds from a shared codebase
 ![Git](https://img.shields.io/badge/Git-141513?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-141513?style=flat&logo=github&logoColor=white)
 
+**Also in use**
+
+Qdrant · Google Gemini · Docusaurus · Patchright · AgentQL · Playwright · SQLite · SQLAlchemy · pandas · Docker Compose · GitHub Actions.
+
 <sub>*Leveling up: Kubernetes · Dapr · Helm · Kafka.*</sub>
 
 ---
@@ -184,11 +215,11 @@ React Native / Expo mobile apps — cross-platform builds from a shared codebase
 <div align="center">
 
 
-<img height="170" alt="Abdul Kabir's most used languages" src="https://github-readme-stats-git-master-rickstaa.vercel.app/api/top-langs/?username=abdul-kabir-jawed&layout=compact&hide_border=false&border_color=c8ccc2&bg_color=edefe9&title_color=141513&text_color=4a4d47&langs_count=8" />
+<img height="170" alt="Abdul Kabir Jawed's most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdul-kabir-jawed&layout=compact&hide_border=false&border_color=c8ccc2&bg_color=edefe9&title_color=141513&text_color=4a4d47&langs_count=8" />
 
 <br/><br/>
 
-<img height="170" alt="Abdul Kabir's GitHub stats" src="https://github-readme-stats-git-master-rickstaa.vercel.app/api?username=abdul-kabir-jawed&show_icons=true&hide_border=false&border_color=c8ccc2&bg_color=edefe9&title_color=141513&text_color=4a4d47&icon_color=141513&rank_icon=percentile&include_all_commits=true&count_private=true" />
+<img height="170" alt="Abdul Kabir Jawed's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=abdul-kabir-jawed&show_icons=true&hide_border=false&border_color=c8ccc2&bg_color=edefe9&title_color=141513&text_color=4a4d47&icon_color=141513&rank_icon=percentile" />
 
 
 </div>
@@ -210,3 +241,5 @@ Building something that needs agents, retrieval, or a front end that actually mo
 <br/>
 
 <img src="assets/footer.png" width="100%" alt="Let's build something — abdulkabirjawed@gmail.com" />
+
+**Abdul Kabir Jawed** — Full-Stack &amp; Agentic AI Engineer · Karachi, Pakistan · [abdulkabirjawed@gmail.com](mailto:abdulkabirjawed@gmail.com) · [LinkedIn](https://www.linkedin.com/in/abdul-kabir-8924a4327/) · [GitHub](https://github.com/abdul-kabir-jawed)
