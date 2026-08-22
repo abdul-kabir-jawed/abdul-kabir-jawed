@@ -36,7 +36,7 @@ My work spans **AI agents, MCP servers, tool orchestration, RAG systems, vectorl
 
 On the frontend, I create responsive and interactive experiences using **Next.js, React, React Native, GSAP, and Three.js**. On the backend, I work with **PostgreSQL, MongoDB, Redis, REST APIs, WebSockets, and scalable service architectures**.
 
-**Work you can read the code of:** a [Physical AI &amp; Humanoid Robotics textbook](https://github.com/abdul-kabir-jawed/agent-mcp-rag-projects/tree/main/physical-ai-humanoid-textbook) (8 chapters, Docusaurus, RAG chatbot on Qdrant + Gemini, Urdu localisation) · a [multi-agent todo application](https://github.com/abdul-kabir-jawed/agent-mcp-rag-projects/tree/main/evolution-of-todo) built in phases from a console app to OpenAI Agents SDK + a 6-tool MCP server + FastAPI + Next.js + Postgres · an [AI job scraper](https://github.com/abdul-kabir-jawed/python-projects/tree/main/scraping-projects/ai-job-scraper) using Patchright and AgentQL against CDP bot detection · [two merged pull requests](https://github.com/abdul-kabir-jawed/contributions) into openai/openai-agents-python.
+**Work you can read the code of:** a [Physical AI &amp; Humanoid Robotics textbook](https://github.com/abdul-kabir-jawed/agent-mcp-rag-projects/tree/main/physical-ai-humanoid-textbook) ([live](https://abdul-kabir-jawed.github.io/agent-mcp-rag-projects/) — 8 chapters, Docusaurus, RAG chatbot on Qdrant + Gemini, on-demand Urdu translation) · a [multi-agent todo application](https://github.com/abdul-kabir-jawed/agent-mcp-rag-projects/tree/main/evolution-of-todo) built in phases from a console app to OpenAI Agents SDK + a 6-tool MCP server + FastAPI + Next.js + Postgres · an [AI job scraper](https://github.com/abdul-kabir-jawed/python-projects/tree/main/scraping-projects/ai-job-scraper) using Patchright and AgentQL against CDP bot detection · [two merged pull requests](https://github.com/abdul-kabir-jawed/contributions) into openai/openai-agents-python.
 
 I'm particularly interested in the intersection of **AI agents, developer tooling, automation, and full-stack product engineering**—turning complex workflows into reliable systems that users can actually use.
 
@@ -107,7 +107,7 @@ Two systems: a Docusaurus textbook with a RAG chatbot, and a multi-agent todo ap
 <td width="50%" valign="top">
 
 #### 📚 &nbsp;[physical-ai-humanoid-textbook](https://github.com/abdul-kabir-jawed/agent-mcp-rag-projects/tree/main/physical-ai-humanoid-textbook)
-8-chapter textbook on physical AI and humanoid robotics, with a retrieval chatbot over its own content and an Urdu locale.
+8-chapter textbook on physical AI and humanoid robotics, with a retrieval chatbot over its own content and on-demand Urdu translation. **[Read it live →](https://abdul-kabir-jawed.github.io/agent-mcp-rag-projects/)**
 <br/><br/>
 `Docusaurus` &nbsp;·&nbsp; `RAG` &nbsp;·&nbsp; `Qdrant + Gemini`
 
@@ -151,7 +151,7 @@ Two merged PRs into `openai/openai-agents-python` — a `NoneType` crash in `Age
 </tr>
 </table>
 
-<sub>Also in this account, still being filled in: 🧰 [claude-code-toolkit](https://github.com/abdul-kabir-jawed/claude-code-toolkit) &nbsp;·&nbsp; ☁️ [cloud-native-cicd](https://github.com/abdul-kabir-jawed/cloud-native-cicd) &nbsp;·&nbsp; 📱 [react-native-projects](https://github.com/abdul-kabir-jawed/react-native-projects) &nbsp;·&nbsp; 🔗 [automation-workflow](https://github.com/abdul-kabir-jawed/automation-workflow) &nbsp;·&nbsp; 🎨 [portfolio](https://github.com/abdul-kabir-jawed/portfolio). Everything in the cards above is live code.</sub>
+<sub>Also in this account, still being filled in: 🧰 [claude-code-toolkit](https://github.com/abdul-kabir-jawed/claude-code-toolkit) &nbsp;·&nbsp; ☁️ [cloud-native-cicd](https://github.com/abdul-kabir-jawed/cloud-native-cicd) &nbsp;·&nbsp; 📱 [react-native-projects](https://github.com/abdul-kabir-jawed/react-native-projects) &nbsp;·&nbsp; 🔗 [automation-workflow](https://github.com/abdul-kabir-jawed/automation-workflow) &nbsp;·&nbsp; 🎨 [abdul-kabir-jawed.github.io](https://github.com/abdul-kabir-jawed/abdul-kabir-jawed.github.io). Everything in the cards above is live code.</sub>
 
 ---
 
