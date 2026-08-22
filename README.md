@@ -151,7 +151,7 @@ Two merged PRs into `openai/openai-agents-python` — a `NoneType` crash in `Age
 </tr>
 </table>
 
-<sub>Also in this account, still being filled in: 🧰 [claude-code-toolkit](https://github.com/abdul-kabir-jawed/claude-code-toolkit) &nbsp;·&nbsp; ☁️ [cloud-native-cicd](https://github.com/abdul-kabir-jawed/cloud-native-cicd) &nbsp;·&nbsp; 📱 [react-native-projects](https://github.com/abdul-kabir-jawed/react-native-projects) &nbsp;·&nbsp; 🔗 [automation-workflow](https://github.com/abdul-kabir-jawed/automation-workflow) &nbsp;·&nbsp; 🎨 [abdul-kabir-jawed.github.io](https://github.com/abdul-kabir-jawed/abdul-kabir-jawed.github.io). Everything in the cards above is live code.</sub>
+<sub>Also in this account — index pages that point into the work above rather than hold their own code: 🧰 [claude-code-toolkit](https://github.com/abdul-kabir-jawed/claude-code-toolkit) &nbsp;·&nbsp; ☁️ [cloud-native-cicd](https://github.com/abdul-kabir-jawed/cloud-native-cicd) &nbsp;·&nbsp; 📱 [react-native-projects](https://github.com/abdul-kabir-jawed/react-native-projects) &nbsp;·&nbsp; 🔗 [automation-workflow](https://github.com/abdul-kabir-jawed/automation-workflow). The portfolio I'm building now lands at 🎨 [abdul-kabir-jawed.github.io](https://github.com/abdul-kabir-jawed/abdul-kabir-jawed.github.io). Everything in the cards above is live code.</sub>
 
 ---
 
@@ -204,7 +204,7 @@ Two merged PRs into `openai/openai-agents-python` — a `NoneType` crash in `Age
 
 **Also in use**
 
-Qdrant · Google Gemini · Docusaurus · Patchright · AgentQL · Playwright · SQLite · SQLAlchemy · pandas · Docker Compose · GitHub Actions.
+Qdrant · Google Gemini · Docusaurus · Patchright · AgentQL · Playwright · SQLite · SQLAlchemy · pandas · Docker Compose · Helm · Kubernetes · Kafka · Redis · GitHub Actions.
 
 <sub>*Leveling up: Kubernetes · Dapr · Helm · Kafka.*</sub>
 
