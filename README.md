@@ -125,7 +125,7 @@ Front-end builds in vanilla HTML, CSS and JavaScript — including a hackathon s
 <td width="50%" valign="top">
 
 #### 🤖 &nbsp;[evolution-of-todo](https://github.com/abdul-kabir-jawed/agent-mcp-rag-projects/tree/main/evolution-of-todo)
-One app rebuilt five times: console → FastAPI → OpenAI Agents SDK → 6-tool MCP server → Next.js + Postgres, with k8s manifests and Compose.
+One app rebuilt across three phases: console → Next.js + FastAPI + Postgres → an OpenAI Agents SDK chat agent with a 6-tool MCP server.
 <br/><br/>
 `Agents SDK` &nbsp;·&nbsp; `FastAPI` &nbsp;·&nbsp; `Next.js`
 
