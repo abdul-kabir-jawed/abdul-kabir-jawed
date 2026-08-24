@@ -210,22 +210,6 @@ Qdrant · Google Gemini · Docusaurus · Patchright · AgentQL · Playwright · 
 
 ---
 
-### ● GitHub
-
-<div align="center">
-
-
-<img height="170" alt="Abdul Kabir Jawed's most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdul-kabir-jawed&layout=compact&hide_border=false&border_color=c8ccc2&bg_color=edefe9&title_color=141513&text_color=4a4d47&langs_count=8" />
-
-<br/><br/>
-
-<img height="170" alt="Abdul Kabir Jawed's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=abdul-kabir-jawed&show_icons=true&hide_border=false&border_color=c8ccc2&bg_color=edefe9&title_color=141513&text_color=4a4d47&icon_color=141513&rank_icon=percentile" />
-
-
-</div>
-
----
-
 ### ● Connect
 
 Building something that needs agents, retrieval, or a front end that actually moves? Let's talk.
